@@ -30,6 +30,10 @@
 
         environment.variables.OJUNY_FLAKE = "path:${repoPath}";
         environment.etc."ojuny/flake-source".text = "${self.outPath}\n";
+        environment.etc."ojuny/flake-upstream" = lib.mkIf (config.ojuny.flakeUpstream != "") {
+          text = config.ojuny.flakeUpstream + "\n";
+          mode = "0644";
+        };
       };
     };
 }

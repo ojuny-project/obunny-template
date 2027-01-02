@@ -27,6 +27,8 @@
         # @option widget = "text"; label = "Repository path"; group = "Paths"; description = "Absolute path, or a path relative to the primary user's home.";
         ojuny.repoPath = "repos/nix-flake";
 
+        ojuny.flakeUpstream = "https://github.com/ojuny-project/obunny-template";
+
         # @option widget = "text"; label = "Hostname"; group = "Identity";
         networking.hostName = "ojuny";
 

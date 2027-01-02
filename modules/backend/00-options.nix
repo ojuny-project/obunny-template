@@ -93,6 +93,12 @@
           description = "Installed flake path, absolute or relative to the primary user's home.";
         };
 
+        flakeUpstream = mkOption {
+          type = types.str;
+          default = "";
+          description = "Upstream repository URL declared by this template. Projected to /etc/ojuny/flake-upstream when non-empty; every template sets its own value in its generated configuration module.";
+        };
+
         backup.enable = mkOption {
           type = types.bool;
           default = true;
