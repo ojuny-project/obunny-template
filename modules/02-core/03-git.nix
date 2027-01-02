@@ -12,8 +12,13 @@
   flake.modules.nixos.desktop-git =
     { ... }:
     {
+      imports = [ inputs.vgit.nixosModules.default ];
+
       config = {
         programs.git.enable = true;
+
+        # @option widget = "switch"; label = "vgit"; group = "Git manager";
+        services.vgit.enable = true;
 
         # @option widget = "text"; label = "Default branch"; group = "Git";
         programs.git.config.init.defaultBranch = "main";

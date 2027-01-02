@@ -64,6 +64,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    vgit = {
+      url = "github:ojuny-project/vgit";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nix-cache-discovery = {
       url = "github:ojuny-project/nix-cache-discovery";
       inputs.nixpkgs.follows = "nixpkgs";
